@@ -1,7 +1,7 @@
 ## How to deploy (our) Django app to Azure Portal in steps
 
 ### 1. Create Resource
-1. Go to [Azure Portal website](https://portal.azure.com/).
+1. Go to [Azure Portal website](https://portal.azure.com/)
 2. Create new resource - Web App + Database
    * Set run environment stack to **Python 3.11**
    * Set DB type to PostgreSQL - **Flexible Server**
@@ -87,7 +87,7 @@
 ]
 ```
 ### 3. Add deployment from GitHub
-1. Go to *Deployment* -> *Deployment Center*
+1. Go to *Deployment* -> *Deployment Center* (still on [Azure Portal website](https://portal.azure.com/))
 2. Select *Source* to **GitHub** (CI/CD)
 3. Fill up all required fields:
     * Organization: praca_inz_pjjj
@@ -98,12 +98,12 @@
 5. You can go to GitHub repository and change things like yaml file name, deployment name, etc.
 
 ### 5. Set up Healt Check (Optional)
-1. Go to Azure Portal
+1. Go to [Azure Portal website](https://portal.azure.com/)
 2. Open *Overview* tab of your Web App
 3. Go to *Health Check* and enable it
 4. Set *Path* to '/health' and save
  
 ### 6. How to manage your app (SSH)
-1. Go to Azure Portal
+1. Go to [Azure Portal website](https://portal.azure.com/)
 2. Go to created Web App and open *Development Tools* -> *SSH*
 3. Now you can access machine where your app is running (e.g you can run `python manage.py createsuperuser`)
