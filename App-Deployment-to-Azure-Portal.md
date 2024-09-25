@@ -5,7 +5,7 @@
 2. Create new resource - Web App + Database
    * Set run environment stack to **Python 3.11**
    * Set DB type to PostgreSQL - **Flexible Server**
-### 2. Set up env variables on Azure
+### 2. Set up environment variables on Azure
 1. Open created Web App resource
 2. Then go to *Settings* -> *Environment Variables*
 3. Edit *App settings* by adding this variables (Advanced edit):
@@ -51,7 +51,7 @@
 ]
 ```
 
-4. Edit *Connection string* in same way and add:
+### 4. Edit *Connection string* in same way and add:
 ```
 [
   {
