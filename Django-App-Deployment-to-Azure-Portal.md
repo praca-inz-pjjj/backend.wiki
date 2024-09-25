@@ -50,7 +50,7 @@
   }
 ]
 ```
-4. Edit *Connection string* in same way and add:
+4. Edit *Connection strings* in same way and add:
 ```
 [
   {
