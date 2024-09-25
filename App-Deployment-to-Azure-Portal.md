@@ -3,8 +3,8 @@
 ### 1. Create Resource
 1. Go to [Azure Portal website](https://portal.azure.com/).
 2. Create new resource - Web App + Database
-   * Set run environment stack to Python 3.11
-   * Set DB type to PostgreSQL - Flexible Server
+   * Set run environment stack to **Python 3.11**
+   * Set DB type to PostgreSQL - **Flexible Server**
 ### 2. Set up env variables on Azure
 1. Open created Web App resource
 2. Then go to *Settings* -> *Environment Variables*
@@ -86,3 +86,12 @@
   }
 ]
 ```
+### 3. Add deployment from GitHub
+1. Go to *Deployment* -> *Deployment Center*
+2. Select *Source* to **GitHub** (CI/CD)
+3. Fill up all required fields:
+    * Organization: praca_inz_pjjj
+    * Repository: backend
+    * Branch: main
+    * Authentication type: Basic authentication
+4. Save
