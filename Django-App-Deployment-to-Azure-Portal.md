@@ -6,7 +6,7 @@
    * Set run environment stack to **Python 3.11**
    * Set DB type to PostgreSQL - **Flexible Server**
 ### 2. Set up environment variables on Azure
-1. Open created Web App resource (still on Azure)
+1. Open created Web App resource
 2. Then go to *Settings* -> *Environment Variables*
 3. Edit *App settings* by adding this variables (Advanced edit):
 ```
@@ -85,7 +85,7 @@
   }
 ]
 ```
-### 3. Change startup
+### 3. Change startup on Azure
 1. Go to *Settings* -> *Configuration* (still on Azure)
 2. Set *Startup Command* to `startup.sh`
 3. Save changes
