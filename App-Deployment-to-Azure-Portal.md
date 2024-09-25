@@ -7,11 +7,12 @@
    * Set DB type to PostgreSQL - Flexible Server
 ### 2. Set up env variables on Azure
 1. Open created Web App resource
-2. Then go to Settings -> Environment Variables
-3. Edit App settings by adding this variables:
+2. Then go to *Settings* -> *Environment Variables*
+3. Edit *App settings* by adding this variables (Advanced edit):
 ```
-  },
+[
   ...
+  },
   {
     "name": "ALLOWED_HOSTS",
     "value": "127.0.0.1 [::1] [APP URL HERE]",
@@ -46,5 +47,42 @@
     "name": "USE_AZURE_POSTGRES",
     "value": "1",
     "slotSetting": false
+  }
+]
+```
+
+4. Edit *Connection string* in same way and add:
+```
+[
+  {
+    "name": "DBHOST",
+    "value": "[DBHOST HERE].postgres.database.azure.com",
+    "type": "PostgreSQL",
+    "slotSetting": false
   },
+  {
+    "name": "DBNAME",
+    "value": "postgres",
+    "type": "PostgreSQL",
+    "slotSetting": false
+  },
+  {
+    "name": "DBPASS",
+    "value": "[PASSWORD HERE]",
+    "type": "PostgreSQL",
+    "slotSetting": false
+  },
+  {
+    "name": "DBPORT",
+    "value": "5432",
+    "type": "PostgreSQL",
+    "slotSetting": false
+  },
+  {
+    "name": "DBUSER",
+    "value": "[DBUSER HERE]",
+    "type": "PostgreSQL",
+    "slotSetting": false
+  }
+]
 ```
