@@ -50,8 +50,7 @@
   }
 ]
 ```
-
-### 4. Edit *Connection string* in same way and add:
+4. Edit *Connection string* in same way and add:
 ```
 [
   {
@@ -97,7 +96,7 @@
 4. Save
 5. You can go to GitHub repository and change things like yaml file name, deployment name, etc.
 
-### 5. Set up Healt Check (Optional)
+### 4. Set up Healt Check (Optional)
 1. Go to [Azure Portal website](https://portal.azure.com/)
 2. Open *Overview* tab of your Web App
 3. Go to *Health Check* and enable it
