@@ -6,7 +6,7 @@
    * Set run environment stack to **Python 3.11**
    * Set DB type to PostgreSQL - **Flexible Server**
 ### 2. Set up environment variables on Azure
-1. Open created Web App resource
+1. Open created Web App resource (still on Azure)
 2. Then go to *Settings* -> *Environment Variables*
 3. Edit *App settings* by adding this variables (Advanced edit):
 ```
@@ -85,8 +85,13 @@
   }
 ]
 ```
-### 3. Add deployment from GitHub
-1. Go to *Deployment* -> *Deployment Center* (still on [Azure Portal website](https://portal.azure.com/))
+### 3. Change startup
+1. Go to *Settings* -> *Configuration* (still on Azure)
+2. Set *Startup Command* to `startup.sh`
+3. Save changes
+
+### 4. Add deployment from GitHub
+1. Go to *Deployment* -> *Deployment Center*
 2. Select *Source* to **GitHub** (CI/CD)
 3. Fill up all required fields:
     * Organization: praca_inz_pjjj
@@ -96,13 +101,13 @@
 4. Save
 5. You can go to GitHub repository and change things like yaml file name, deployment name, etc.
 
-### 4. Set up Healt Check (Optional)
+### 5. Set up Healt Check (Optional)
 1. Go to [Azure Portal website](https://portal.azure.com/)
 2. Open *Overview* tab of your Web App
 3. Go to *Health Check* and enable it
 4. Set *Path* to '/health' and save
  
-### 6. How to manage your app (SSH)
+### 7. How to manage your app (SSH)
 1. Go to [Azure Portal website](https://portal.azure.com/)
 2. Go to created Web App and open *Development Tools* -> *SSH*
 3. Now you can access machine where your app is running (e.g you can run `python manage.py createsuperuser`)
